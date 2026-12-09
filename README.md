@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Thắng 👋
 
-<!--
-**ThangRanggg/ThangRanggg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Hanoi University of Science and Technology (HUST).
+I enjoy turning papers into code and building small tools that save me time.
+Outside of coding, I enjoy playing football.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Vision-Language-Action models** — I'm reading VLA papers and running small
+  vision-language fine-tuning experiments to get hands-on with the basics.
+- **Personal projects** — I'm building app(not public yet), and maintaining a
+  [Codeforces Polygon uploader](https://github.com/ThangRanggg/Polygon-uploader)
+  for my tutoring work.
+
+## Tools I use
+
+- **Languages** — Python, C++, JavaScript, Java
+- **Experiments** — PyTorch, Jupyter, Google Colab
+- **Development** — Git, GitHub, VS Code
+
+## How to reach me
+
+- [facebook](https://web.facebook.com/GiangThang2007/)
+- For project questions or suggestions, open an issue in the relevant repository.
