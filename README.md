@@ -1,7 +1,7 @@
 # Hi, I'm Thắng 👋
 
 I'm a Computer Science student at Hanoi University of Science and Technology (HUST).
-I enjoy turning papers into code and building small tools that save me time.
+I enjoy turning ideas into code and building small tools that save me time.
 Outside of coding, I enjoy playing football.
 
 ## What I'm working on
